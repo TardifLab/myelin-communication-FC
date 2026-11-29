@@ -1,0 +1,5 @@
+panel,measure,network,spearman_rho,ci95_lower,ci95_upper
+B,Mean edge weight versus sensory-association axis,Tract caliber,-0.6182,-0.6316,-0.5995
+B,Mean edge weight versus sensory-association axis,Myelin density,0.3695,0.2578,0.4635
+B,Mean edge weight versus sensory-association axis,g-ratio,0.2536,0.1875,0.3073
+B,Mean edge weight versus sensory-association axis,Inverse delay,-0.4038,-0.4219,-0.3866

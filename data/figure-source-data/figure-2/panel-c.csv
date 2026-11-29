@@ -1,0 +1,7 @@
+panel,measure,network,spearman_rho,ci95_lower,ci95_upper
+C,Mean edge weight versus tract caliber topology,Myelin density,-0.4516,-0.5132,-0.3679
+C,Mean edge weight versus tract caliber topology,g-ratio,-0.1418,-0.1789,-0.0930
+C,Mean edge weight versus tract caliber topology,Inverse delay,0.6020,0.5770,0.6219
+C,Weighted clustering versus tract caliber topology,Myelin density,0.7499,0.7344,0.7619
+C,Weighted clustering versus tract caliber topology,g-ratio,0.7900,0.7784,0.7982
+C,Weighted clustering versus tract caliber topology,Inverse delay,0.8898,0.8780,0.8979

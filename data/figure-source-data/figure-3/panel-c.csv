@@ -1,0 +1,26 @@
+row_network,column_network,metric,similarity,optimal_k
+MTsat,Caliber,1 - VI/VImax,0.0820,
+MTsat,1/Delay,1 - VI/VImax,0.1819,
+MTsat,g-ratio,1 - VI/VImax,0.1303,
+MTsat,Delay,1 - VI/VImax,0.1971,
+MTsat,MTsat,,NaN,7
+Delay,Caliber,1 - VI/VImax,0.0000,
+Delay,1/Delay,1 - VI/VImax,0.1400,
+Delay,g-ratio,1 - VI/VImax,0.1789,
+Delay,Delay,,NaN,5
+Delay,MTsat,AMI,0.5165,
+g-ratio,Caliber,1 - VI/VImax,0.1882,
+g-ratio,1/Delay,1 - VI/VImax,0.2378,
+g-ratio,g-ratio,,NaN,9
+g-ratio,Delay,AMI,0.5262,
+g-ratio,MTsat,AMI,0.5474,
+1/Delay,Caliber,1 - VI/VImax,0.6063,
+1/Delay,1/Delay,,NaN,7
+1/Delay,g-ratio,AMI,0.5875,
+1/Delay,Delay,AMI,0.4523,
+1/Delay,MTsat,AMI,0.5403,
+Caliber,Caliber,,NaN,8
+Caliber,1/Delay,AMI,0.7781,
+Caliber,g-ratio,AMI,0.5757,
+Caliber,Delay,AMI,0.3922,
+Caliber,MTsat,AMI,0.5035,

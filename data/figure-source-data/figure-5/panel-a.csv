@@ -1,0 +1,121 @@
+spectral_window,communication_model,weight,fraction
+global,SPE,tract caliber,0.1025
+global,SPE,myelin density,0.5828
+global,SPE,g-ratio,0.5114
+global,SPE,delay,0.7408
+global,NE,tract caliber,0.0999
+global,NE,myelin density,0.5469
+global,NE,g-ratio,0.5476
+global,NE,delay,0.7521
+global,SIE,tract caliber,0.7089
+global,SIE,myelin density,0.5655
+global,SIE,g-ratio,0.6153
+global,SIE,delay,0.8168
+global,PT,tract caliber,0.7922
+global,PT,myelin density,0.8261
+global,PT,g-ratio,0.8018
+global,PT,delay,0.8108
+global,CMY,tract caliber,0.5074
+global,CMY,myelin density,0.8383
+global,CMY,g-ratio,0.8399
+global,CMY,delay,0.8156
+global,DE,tract caliber,0.4539
+global,DE,myelin density,0.0277
+global,DE,g-ratio,0.0273
+global,DE,delay,0.0408
+meso,SPE,tract caliber,0.7654
+meso,SPE,myelin density,0.1565
+meso,SPE,g-ratio,0.0901
+meso,SPE,delay,0.1165
+meso,NE,tract caliber,0.7674
+meso,NE,myelin density,0.1921
+meso,NE,g-ratio,0.1195
+meso,NE,delay,0.1169
+meso,SIE,tract caliber,0.1488
+meso,SIE,myelin density,0.2046
+meso,SIE,g-ratio,0.1235
+meso,SIE,delay,0.0598
+meso,PT,tract caliber,0.0588
+meso,PT,myelin density,0.0468
+meso,PT,g-ratio,0.0475
+meso,PT,delay,0.0495
+meso,CMY,tract caliber,0.3249
+meso,CMY,myelin density,0.0694
+meso,CMY,g-ratio,0.0669
+meso,CMY,delay,0.0937
+meso,DE,tract caliber,0.0327
+meso,DE,myelin density,0.1929
+meso,DE,g-ratio,0.1922
+meso,DE,delay,0.1684
+local,SPE,tract caliber,0.0463
+local,SPE,myelin density,0.0912
+local,SPE,g-ratio,0.0941
+local,SPE,delay,0.0695
+local,NE,tract caliber,0.0466
+local,NE,myelin density,0.0821
+local,NE,g-ratio,0.0796
+local,NE,delay,0.0622
+local,SIE,tract caliber,0.0839
+local,SIE,myelin density,0.0764
+local,SIE,g-ratio,0.0822
+local,SIE,delay,0.0448
+local,PT,tract caliber,0.0525
+local,PT,myelin density,0.0457
+local,PT,g-ratio,0.0530
+local,PT,delay,0.0532
+local,CMY,tract caliber,0.1199
+local,CMY,myelin density,0.0325
+local,CMY,g-ratio,0.0331
+local,CMY,delay,0.0407
+local,DE,tract caliber,0.1330
+local,DE,myelin density,0.3196
+local,DE,g-ratio,0.3189
+local,DE,delay,0.3141
+local+,SPE,tract caliber,0.0858
+local+,SPE,myelin density,0.1695
+local+,SPE,g-ratio,0.3044
+local+,SPE,delay,0.0732
+local+,NE,tract caliber,0.0861
+local+,NE,myelin density,0.1790
+local+,NE,g-ratio,0.2533
+local+,NE,delay,0.0687
+local+,SIE,tract caliber,0.0584
+local+,SIE,myelin density,0.1535
+local+,SIE,g-ratio,0.1790
+local+,SIE,delay,0.0786
+local+,PT,tract caliber,0.0965
+local+,PT,myelin density,0.0814
+local+,PT,g-ratio,0.0976
+local+,PT,delay,0.0866
+local+,CMY,tract caliber,0.0478
+local+,CMY,myelin density,0.0598
+local+,CMY,g-ratio,0.0601
+local+,CMY,delay,0.0501
+local+,DE,tract caliber,0.3803
+local+,DE,myelin density,0.4598
+local+,DE,g-ratio,0.4615
+local+,DE,delay,0.4767
+k=1,SPE,tract caliber,0.1230
+k=1,SPE,myelin density,0.8192
+k=1,SPE,g-ratio,0.8372
+k=1,SPE,delay,0.7082
+k=1,NE,tract caliber,0.0962
+k=1,NE,myelin density,0.6304
+k=1,NE,g-ratio,0.6972
+k=1,NE,delay,0.5878
+k=1,SIE,tract caliber,0.7695
+k=1,SIE,myelin density,0.8148
+k=1,SIE,g-ratio,0.7967
+k=1,SIE,delay,0.7369
+k=1,PT,tract caliber,0.8936
+k=1,PT,myelin density,0.8829
+k=1,PT,g-ratio,0.8758
+k=1,PT,delay,0.8883
+k=1,CMY,tract caliber,0.0574
+k=1,CMY,myelin density,0.3420
+k=1,CMY,g-ratio,0.3414
+k=1,CMY,delay,0.2258
+k=1,DE,tract caliber,0.9577
+k=1,DE,myelin density,0.9164
+k=1,DE,g-ratio,0.9198
+k=1,DE,delay,0.9659

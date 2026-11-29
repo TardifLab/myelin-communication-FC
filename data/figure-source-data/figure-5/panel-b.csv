@@ -1,0 +1,13 @@
+communication_model,distance_group,cohens_d
+SPE,long,0.8922
+SPE,short,-0.7263
+NE,long,0.7485
+NE,short,-0.6481
+SIE,long,0.5942
+SIE,short,-0.5138
+PT,long,-0.0143
+PT,short,-0.0748
+CMY,long,0.3219
+CMY,short,-0.2887
+DE,long,0.4539
+DE,short,-0.3706

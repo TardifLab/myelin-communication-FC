@@ -1,0 +1,7 @@
+operator,weight,wasserstein_distance
+adjacency,myelin_density,0.4787
+adjacency,g_ratio,0.4739
+adjacency,inverse_delay,0.3607
+laplacian,myelin_density,0.2289
+laplacian,g_ratio,0.2320
+laplacian,inverse_delay,0.2715
